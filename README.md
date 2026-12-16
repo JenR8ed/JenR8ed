@@ -1,10 +1,16 @@
 # Hi, I'm Jennifer McKinley 👋
 
-**AI Engineer · SDET Architect · Agentic Systems Builder**
+**AI Engineer | SDET Architect**
 
-I build AI systems and the engineering infrastructure around them: turning messy real-world inputs into structured workflows with validation, automation, and tests.
+I build AI systems and the test automation that proves they work: Selenium/Java and Playwright suites, Python validation pipelines, and agentic workflows with typed contracts, regression tests, and human-review gates.
 
-**Portfolio:** [jenr8edai.com](https://jenr8edai.com)
+**Currently seeking:** Senior SDET / test automation and AI engineering roles (remote-first, SF Bay Area based).
+
+**Portfolio:** [jenr8edai.com](https://jenr8edai.com) · **LinkedIn:** [in/jenr8ed-ai](https://www.linkedin.com/in/jenr8ed-ai)
+
+- **Flagship:** [AI-List-Assist](https://github.com/JenR8ed/AI-List-Assist) — multimodal product-photo intake turned into structured marketplace listing drafts with deterministic validation and human approval gates.
+- **Quality engineering:** [sqatester](https://github.com/JenR8ed/sqatester) — React/Vite portfolio with test examples.
+- **Agentic tooling:** [jaios-notion-gateway](https://github.com/JenR8ed/jaios-notion-gateway) and the JAIOS workspace components below.
 
 ## 🎯 Flagship build
 
@@ -33,7 +39,7 @@ That means typed contracts, regression tests, human-review boundaries, and deplo
 | [jenr8ed-deploy-kit](https://github.com/JenR8ed/jenr8ed-deploy-kit) | Deployment templates, checklists, and migration notes | Tooling documentation; execution examples under review |
 | [Hermes Agentic Model Picker](https://github.com/JenR8ed/hermes-agentic-model-picker-demo) | Small Gradio experiment in task-to-model/tool routing | Research prototype |
 
-The terminal portfolio source and the experimental AI List Assist lab are private. The public portfolio destination is [jenr8edai.com](https://jenr8edai.com/).
+The public portfolio destination is [jenr8edai.com](https://jenr8edai.com/); its source is [AI-Agentic-Terminal-Portfolio](https://github.com/JenR8ed/AI-Agentic-Terminal-Portfolio).
 
 ## 🧩 JAIOS
 
@@ -43,7 +49,7 @@ An emerging AI workspace architecture for agent state, tools, project context, d
 
 **AI / Agentic:** Python · Gemini · multimodal workflows · prompt engineering · model routing · structured outputs
 
-**Testing:** pytest · API testing · regression automation · CI/CD
+**Testing:** Selenium · Java · Playwright · pytest · API testing · regression automation · CI/CD
 
 **Application:** Flask · FastAPI (migration) · React · TypeScript · TailwindCSS · REST APIs
 
