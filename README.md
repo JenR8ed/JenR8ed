@@ -39,7 +39,7 @@ That means typed contracts, regression tests, human-review boundaries, and deplo
 | [jenr8ed-deploy-kit](https://github.com/JenR8ed/jenr8ed-deploy-kit) | Deployment templates, checklists, and migration notes | Tooling documentation; execution examples under review |
 | [Hermes Agentic Model Picker](https://github.com/JenR8ed/hermes-agentic-model-picker-demo) | Small Gradio experiment in task-to-model/tool routing | Research prototype |
 
-The public portfolio destination is [jenr8edai.com](https://jenr8edai.com/); its source is [AI-Agentic-Terminal-Portfolio](https://github.com/JenR8ed/AI-Agentic-Terminal-Portfolio).
+The public portfolio destination is [jenr8edai.com](https://jenr8edai.com/).
 
 ## 🧩 JAIOS
 
